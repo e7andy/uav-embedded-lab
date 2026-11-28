@@ -33,8 +33,18 @@ rather than soldering a frame from scratch.
 | Rubber dampers, O-rings and screws | Mounting of the air unit and canopy |
 | Two antennas with U.FL connector | Presumably for the built-in ELRS receiver |
 | USB-C adapter board with cable | External USB port to the flight controller |
-| White coiled strip with connector | To be identified |
+| White coiled strip with connector | NightFire RGB LED strip, controlled from Betaflight |
 | Hex key and screwdriver | |
+
+## References
+
+- [BetaFPV product page](https://betafpv.com/products/pavo20-pro-ii-brushless-whoop-quadcopter):
+  installation videos for the DJI O4 Air Unit (applies to the O4 Wide) and the O4 Air Unit Pro.
+- [Pavo20 Pro II instruction manual](https://manuals.plus/asin/B0G6KTGCJ6.pdf): step-by-step
+  assembly. Shows the O4 Pro; skip the steps that only apply to it. Tools: 1.5 mm hex key and
+  tweezers.
+- [Oscar Liang's review](https://oscarliang.com/betafpv-pavo20-pro-v2/): detail photos of the
+  camera mount and rear antenna mount.
 
 ## Build plan
 
@@ -46,6 +56,7 @@ rather than soldering a frame from scratch.
 
 ### 2. Air unit
 
+- [ ] Watch the O4 Air Unit installation video before taking anything apart.
 - [ ] Choose the canopy and mount matching the O4 Wide.
 - [ ] Fit the camera at a low uptilt to start with (about 10–15°, matching the simulator setting).
 - [ ] Mount the air unit with the dampers, route the cable so it cannot reach the props.
