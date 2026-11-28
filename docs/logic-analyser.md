@@ -29,6 +29,12 @@ the flight controllers in this lab.
 - Heat-shrink tube Ø3 mm
 - USB A to micro-B data cable
 
+![Parts for the logic analyser](images/logic-analyser-parts.jpg)
+
+*The parts on the soldering mat: heat-shrink assortment, micro test clips, jumper wires
+(male/female), Raspberry Pi Pico H, JST-SH cable with open ends, pin header, 330 Ω resistors
+and the 400-point breadboard.*
+
 ## Firmware and software
 
 Two options, both free:
