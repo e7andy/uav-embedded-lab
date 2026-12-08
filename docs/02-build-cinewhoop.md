@@ -12,10 +12,10 @@ rather than soldering a frame from scratch.
 | Part | Choice |
 | --- | --- |
 | Kit | BetaFPV Pavo20 Pro II PNP, ELRS 2.4 GHz |
-| Flight controller | F4 2-3S 20A AIO, STM32F405, ICM-42688-P gyro, barometer, 16 MB blackbox, built-in ELRS receiver |
+| Flight controller | 2-3S 20A AIO, Artery AT32F435 (Betaflight target `BETAFPVF435`), ICM-42605 gyro, barometer, 16 MB blackbox, built-in ELRS receiver |
 | Motors | 1104 7200 KV |
 | Props | Gemfan 2218 3-blade, 1.5 mm shaft, with ducts |
-| Video | DJI O4 Wide Air Unit (to be fitted) |
+| Video | DJI O4 Wide Air Unit |
 | Battery | 3S LiHV, XT30 (see [battery handling](battery-handling.md), packs B3-01 – B3-04) |
 
 ## Unboxing
@@ -59,8 +59,8 @@ cut-outs in the top plate; the LED controller board sits at the rear.*
 | XT30 lead (red/black) | Soldered at the rear of the board | Battery input |
 | 6-pin cable with black connector | Rear of the board | DJI O4 cable, plugs into the air unit |
 | White plug-in connectors, 4 pcs | One per motor arm | Motor connectors (motors can be swapped without soldering) |
-| Pads `5V G T6 R6` | Right edge | UART6 with 5 V and GND |
-| Pads `5V G T1 R1` | Right edge | UART1 with 5 V and GND |
+| Pads `5V G T6 R6` | Right edge | UART6 with 5 V and GND, free (not assigned in Betaflight) |
+| Pads `5V G T1 R1` | Right edge | UART1 with 5 V and GND, free (not assigned in Betaflight) |
 | `GND` and one further pad | Lower right edge | Ground and a supply pad (label unclear, *to verify*) |
 | Twisted red/yellow/black lead | Red/black on the battery pads, yellow on a signal pad | Power and control signal to the LED controller board (*to verify* which pad) |
 | LED controller board, buttons `K1 M&S` and `K2 C&B` | Rear of the top side | NightFire LED strip; presumably mode/speed and colour/brightness |
@@ -70,9 +70,10 @@ cut-outs in the top plate; the LED controller board sits at the rear.*
 | TDK InvenSense ICM-42605 | Bottom side | Gyro/accelerometer (IMU) |
 | Puya PY25Q128HA | Bottom side | 128 Mbit (16 MB) SPI flash for blackbox logging |
 
-Which UART is used by the built-in receiver and which by the O4 is *to verify* in Betaflight. The
-free UART is a natural tap point for the [logic analyser](logic-analyser.md), for example to capture
-CRSF or MSP traffic.
+Betaflight Ports tab (2026-12-08): UART3 is Serial RX (the built-in ELRS receiver) and UART4 is the
+VTX link to the O4 (MSP + DisplayPort). Both are internal, so UART1 and UART6 on the pads are free.
+These are natural tap points for the [logic analyser](logic-analyser.md), or for a GPS later.
+The LED strip is driven from pin A09 (TIM1 CH2) via `LED_STRIP` in Betaflight.
 
 ## References
 
@@ -112,9 +113,14 @@ CRSF or MSP traffic.
 
 - [x] Power up through the smoke stopper the first time (2026-12-08). No fault indicated; the LED
       strip lit and responded to K1/K2.
-- [ ] Check in Betaflight that the gyro, barometer and blackbox flash are detected.
-- [ ] Record firmware version and save the original configuration with `diff all` in
-      `config/cinewhoop/` before changing anything.
+- [x] Check in Betaflight that the gyro, barometer and blackbox flash are detected (2026-12-08).
+      Gyro, accelerometer and barometer detected; blackbox flash 16 MB.
+- [x] Record firmware version and save the original configuration with `diff all` in
+      `config/cinewhoop/` before changing anything (2026-12-08). Betaflight 2025.12.5, target
+      `BETAFPVF435`, saved as
+      [betaflight-2025.12.5-factory.txt](../config/cinewhoop/betaflight-2025.12.5-factory.txt).
+- [ ] Select PID profile 2 ("DJI O4", index 1) instead of the active profile 1 ("O4 Pro"), since
+      the O4 Wide is the lighter air unit.
 
 ### 4. Radio link and video
 
