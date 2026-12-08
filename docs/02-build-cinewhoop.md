@@ -110,7 +110,8 @@ CRSF or MSP traffic.
 
 ### 3. First power-up
 
-- [ ] Power up through the smoke stopper the first time.
+- [x] Power up through the smoke stopper the first time (2026-12-08). No fault indicated; the LED
+      strip lit and responded to K1/K2.
 - [ ] Check in Betaflight that the gyro, barometer and blackbox flash are detected.
 - [ ] Record firmware version and save the original configuration with `diff all` in
       `config/cinewhoop/` before changing anything.
@@ -140,4 +141,6 @@ CRSF or MSP traffic.
 
 ## Notes
 
-To be filled in during the build.
+- 2026-12-08: The last centimetre of the white silicone diffuser on the NightFire LED strip was
+  broken off on delivery. The LED circuit inside is intact and the strip works when tested on
+  the LED controller board.
