@@ -5,7 +5,7 @@ build in the spring. It arrives as a PNP kit (plug and play, no camera or video 
 so the build is about fitting the digital video system, wiring, configuration and verification
 rather than soldering a frame from scratch.
 
-> **Status:** parts delivered 2026-11, build not started.
+> **Status:** parts delivered 2026-11, inspection started.
 
 ## Platform
 
@@ -51,7 +51,8 @@ rather than soldering a frame from scratch.
 ### 1. Inspection before power-up
 
 - [ ] Check that all screws are tight, props sit correctly and no wires touch the props.
-- [ ] Weigh the frame without battery and air unit: ___ g.
+- [x] Weigh the frame without battery and air unit: 73.82 g (2026-12-08). BetaFPV specifies
+      72.6 g for the PNP version.
 - [ ] Identify the connectors on the AIO board (air unit, USB, battery) and photograph both sides.
 
 ### 2. Air unit
