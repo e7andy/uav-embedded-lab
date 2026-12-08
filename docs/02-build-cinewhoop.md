@@ -100,10 +100,13 @@ CRSF or MSP traffic.
 
 - [x] Watch the O4 Air Unit installation video before taking anything apart (2026-12-08).
 - [x] Choose the canopy and mount matching the O4 Wide (2026-12-08).
-- [ ] Fit the camera at a low uptilt to start with (about 10–15°, matching the simulator setting).
+- [x] Fit the camera at a low uptilt to start with (about 10–15°, matching the simulator setting).
+      Set to the lowest position on the mount, presumably about 10° (2026-12-08).
 - [x] Mount the air unit with the dampers, route the cable so it cannot reach the props (2026-12-08).
-- [ ] Fit the O4 antenna(s) away from the props and the ELRS antenna.
+- [x] Fit the O4 antenna(s) away from the props and the ELRS antenna (2026-12-08).
 - [ ] Never power the air unit without its antenna connected.
+- [x] Weigh without battery, air unit fitted: 93.89 g (2026-12-08). The O4 Wide with bracket and
+      canopy adds 20.07 g. With a 42 g LAVA II 580 mAh pack the take-off weight is about 136 g.
 
 ### 3. First power-up
 
