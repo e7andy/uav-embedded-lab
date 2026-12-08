@@ -119,8 +119,8 @@ The LED strip is driven from pin A09 (TIM1 CH2) via `LED_STRIP` in Betaflight.
       `config/cinewhoop/` before changing anything (2026-12-08). Betaflight 2025.12.5, target
       `BETAFPVF435`, saved as
       [betaflight-2025.12.5-factory.txt](../config/cinewhoop/betaflight-2025.12.5-factory.txt).
-- [ ] Select PID profile 2 ("DJI O4", index 1) instead of the active profile 1 ("O4 Pro"), since
-      the O4 Wide is the lighter air unit.
+- [x] Select PID profile 2 ("DJI O4", index 1) instead of the active profile 1 ("O4 Pro"), since
+      the O4 Wide is the lighter air unit (2026-12-08).
 
 ### 4. Radio link and video
 
