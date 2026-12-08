@@ -98,10 +98,10 @@ CRSF or MSP traffic.
 
 ### 2. Air unit
 
-- [ ] Watch the O4 Air Unit installation video before taking anything apart.
-- [ ] Choose the canopy and mount matching the O4 Wide.
+- [x] Watch the O4 Air Unit installation video before taking anything apart (2026-12-08).
+- [x] Choose the canopy and mount matching the O4 Wide (2026-12-08).
 - [ ] Fit the camera at a low uptilt to start with (about 10–15°, matching the simulator setting).
-- [ ] Mount the air unit with the dampers, route the cable so it cannot reach the props.
+- [x] Mount the air unit with the dampers, route the cable so it cannot reach the props (2026-12-08).
 - [ ] Fit the O4 antenna(s) away from the props and the ELRS antenna.
 - [ ] Never power the air unit without its antenna connected.
 
