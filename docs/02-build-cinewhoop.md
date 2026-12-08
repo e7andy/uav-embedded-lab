@@ -141,6 +141,5 @@ CRSF or MSP traffic.
 
 ## Notes
 
-- 2026-12-08: The last centimetre of the white silicone diffuser on the NightFire LED strip was
-  broken off on delivery. The LED circuit inside is intact and the strip works when tested on
-  the LED controller board.
+- 2026-12-08: The NightFire LED strip was too long for the frame and overlapped, so it was
+  shortened at the far end (away from the connector) to fit.
