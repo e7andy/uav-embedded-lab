@@ -50,7 +50,7 @@ rather than soldering a frame from scratch.
 
 ### 1. Inspection before power-up
 
-- [ ] Check that all screws are tight, props sit correctly and no wires touch the props.
+- [x] Check that all screws are tight, props sit correctly and no wires touch the props (2026-12-08).
 - [x] Weigh the frame without battery and air unit: 73.82 g (2026-12-08). BetaFPV specifies
       72.6 g for the PNP version.
 - [ ] Identify the connectors on the AIO board (air unit, USB, battery) and photograph both sides.
