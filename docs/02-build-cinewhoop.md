@@ -81,6 +81,8 @@ CRSF or MSP traffic.
 - [Pavo20 Pro II instruction manual](https://manuals.plus/asin/B0G6KTGCJ6.pdf): step-by-step
   assembly. Shows the O4 Pro; skip the steps that only apply to it. Tools: 1.5 mm hex key and
   tweezers.
+- [O4 Wide installation video](https://www.youtube.com/watch?v=g812WKOZkf4): step-by-step
+  mounting of the O4 Wide. Recommended for step 2.
 - [Oscar Liang's review](https://oscarliang.com/betafpv-pavo20-pro-v2/): detail photos of the
   camera mount and rear antenna mount.
 
