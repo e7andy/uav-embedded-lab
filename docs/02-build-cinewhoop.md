@@ -36,6 +36,44 @@ rather than soldering a frame from scratch.
 | White coiled strip with connector | NightFire RGB LED strip, controlled from Betaflight |
 | Hex key and screwdriver | |
 
+## AIO board connectors
+
+Photographed 2026-12-08 during the inspection. Items marked *to verify* will be checked in the
+Betaflight Configurator Ports tab at first power-up.
+
+![Top side: frame top plate with the LED controller board at the rear](images/02-build-cinewhoop-top.jpg)
+
+*Top side, where the air unit and Bracket II mount. The motor connectors are visible through the
+cut-outs in the top plate; the LED controller board sits at the rear.*
+
+![Bottom side with the duct frame removed](images/02-build-cinewhoop-bottom.jpg)
+
+*Bottom side with the duct frame removed.*
+
+![Close-up of the UART pads on the right edge](images/02-build-cinewhoop-uart-pads.jpg)
+
+*Close-up of the right edge with the UART pads.*
+
+| Connector / part | Location | Function |
+| --- | --- | --- |
+| XT30 lead (red/black) | Soldered at the rear of the board | Battery input |
+| 6-pin cable with black connector | Rear of the board | DJI O4 cable, plugs into the air unit |
+| White plug-in connectors, 4 pcs | One per motor arm | Motor connectors (motors can be swapped without soldering) |
+| Pads `5V G T6 R6` | Right edge | UART6 with 5 V and GND |
+| Pads `5V G T1 R1` | Right edge | UART1 with 5 V and GND |
+| `GND` and one further pad | Lower right edge | Ground and a supply pad (label unclear, *to verify*) |
+| Twisted red/yellow/black lead | Red/black on the battery pads, yellow on a signal pad | Power and control signal to the LED controller board (*to verify* which pad) |
+| LED controller board, buttons `K1 M&S` and `K2 C&B` | Rear of the top side | NightFire LED strip; presumably mode/speed and colour/brightness |
+| Electrolytic capacitor | Bottom side | Damps voltage spikes from the motors |
+| Buzzer | Bottom side | Alarm and lost-model beeper |
+| Thin red wire | Front of the bottom side | Antenna for the built-in ELRS receiver (*to verify*) |
+| TDK InvenSense ICM-42605 | Bottom side | Gyro/accelerometer (IMU) |
+| Puya PY25Q128HA | Bottom side | 128 Mbit (16 MB) SPI flash for blackbox logging |
+
+Which UART is used by the built-in receiver and which by the O4 is *to verify* in Betaflight. The
+free UART is a natural tap point for the [logic analyser](logic-analyser.md), for example to capture
+CRSF or MSP traffic.
+
 ## References
 
 - [BetaFPV product page](https://betafpv.com/products/pavo20-pro-ii-brushless-whoop-quadcopter):
@@ -53,7 +91,8 @@ rather than soldering a frame from scratch.
 - [x] Check that all screws are tight, props sit correctly and no wires touch the props (2026-12-08).
 - [x] Weigh the frame without battery and air unit: 73.82 g (2026-12-08). BetaFPV specifies
       72.6 g for the PNP version.
-- [ ] Identify the connectors on the AIO board (air unit, USB, battery) and photograph both sides.
+- [x] Identify the connectors on the AIO board (air unit, USB, battery) and photograph both sides
+      (2026-12-08). See [AIO board connectors](#aio-board-connectors).
 
 ### 2. Air unit
 
