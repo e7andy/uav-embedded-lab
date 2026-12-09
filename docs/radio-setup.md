@@ -50,6 +50,14 @@ A binding phrase (flashed into both ends) removes the need for step 2–3 and ma
 
 | Item | Value |
 | --- | --- |
-| ELRS version, radio | *to be filled in* |
+| ELRS version, radio | 3.3.1 (internal module, 2026-12-09) |
 | ELRS version, Pavo20 receiver | *to be filled in* |
 | Bound | *to be filled in* |
+
+## Firmware updates
+
+- **EdgeTX:** flashed with EdgeTX Buddy (buddy.edgetx.org) after backing up the SD card. Update
+  the SD card contents to the matching version.
+- **ELRS:** major versions are not compatible over the air. ELRS 4.x cannot bind with 3.x, so the
+  radio module and every receiver must be moved to 4.x together. Until then the radio stays on
+  3.x; updating within 3.x (latest 3.6.x) is safe.
