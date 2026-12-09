@@ -75,7 +75,7 @@ The manual bind procedure above is the fallback when no binding phrase is set.
 | ELRS version, Pavo20 receiver | Factory 3.5.6 (ISM2G4), now 3.6.4 (CE_LBT). Target BETAFPV 2.4GHz AIO RX (`Unified_ESP8285_2400_RX`) |
 | Flashed 3.6.4 LBT + binding phrase, radio | 2026-12-09, via EdgeTX Passthrough |
 | Flashed 3.6.4 LBT + binding phrase, Pavo20 receiver | 2026-12-09, via WiFi (receiver hotspot, 10.0.0.1) |
-| Bound | *to be filled in* |
+| Bound | Pavo20 connected via binding phrase, 2026-12-09 |
 
 ## Firmware updates
 

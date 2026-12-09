@@ -124,7 +124,8 @@ The LED strip is driven from pin A09 (TIM1 CH2) via `LED_STRIP` in Betaflight.
 
 ### 4. Radio link and video
 
-- [ ] Bind the built-in ELRS receiver to the radio (see [radio setup](radio-setup.md)).
+- [x] Bind the built-in ELRS receiver to the radio (see [radio setup](radio-setup.md)). Connected via
+      binding phrase on 2026-12-09: solid green LED and RSSI shown on the radio.
 - [ ] Check the channel order and the switch layout: arm, flight modes, profile switch.
 - [ ] Bind the O4 Wide to the goggles and check the image and OSD.
 - [x] Check that the transmit power settings follow EU limits: radio and receiver flashed with
