@@ -62,17 +62,19 @@ Configurator, otherwise they will not bind.
 | Binding phrase | Yes (kept in a password manager, never in this repo) | New receivers connect without bind mode |
 | Packet rate (Lua, per model) | 250 Hz | Default; more range and robustness. 500 Hz may be tried later for lower latency |
 
-The factory regulatory domain of the Pavo20 receiver is unknown; many ship with ISM. If binding
-with the factory firmware fails, a domain mismatch is the likely cause.
+The Pavo20 receiver shipped with the ISM (FCC) domain and would not have bound to an LBT radio,
+so it had to be reflashed. BetaFPV warns that flashing the wrong target can damage the hardware;
+the web UI only checks the firmware family (`Unified_ESP8285_2400_RX`), so the target must be
+chosen correctly in the Configurator.
 
 The manual bind procedure above is the fallback when no binding phrase is set.
 
 | Item | Value |
 | --- | --- |
 | ELRS version, radio | 3.6.4 (internal module, updated from 3.3.1 on 2026-12-09) |
-| ELRS version, Pavo20 receiver | *to be filled in* |
+| ELRS version, Pavo20 receiver | Factory 3.5.6 (ISM2G4), now 3.6.4 (CE_LBT). Target BETAFPV 2.4GHz AIO RX (`Unified_ESP8285_2400_RX`) |
 | Flashed 3.6.4 LBT + binding phrase, radio | 2026-12-09, via EdgeTX Passthrough |
-| Flashed 3.6.4 LBT + binding phrase, Pavo20 receiver | *to be filled in* |
+| Flashed 3.6.4 LBT + binding phrase, Pavo20 receiver | 2026-12-09, via WiFi (receiver hotspot, 10.0.0.1) |
 | Bound | *to be filled in* |
 
 ## Firmware updates

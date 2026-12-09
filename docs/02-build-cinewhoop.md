@@ -12,7 +12,7 @@ rather than soldering a frame from scratch.
 | Part | Choice |
 | --- | --- |
 | Kit | BetaFPV Pavo20 Pro II PNP, ELRS 2.4 GHz |
-| Flight controller | 2-3S 20A AIO, Artery AT32F435 (Betaflight target `BETAFPVF435`), ICM-42605 gyro, barometer, 16 MB blackbox, built-in ELRS receiver |
+| Flight controller | 2-3S 20A AIO, Artery AT32F435 (Betaflight target `BETAFPVF435`), ICM-42605 gyro, barometer, 16 MB blackbox, built-in serial ELRS receiver (ESP8285, UART3) |
 | Motors | 1104 7200 KV |
 | Props | Gemfan 2218 3-blade, 1.5 mm shaft, with ducts |
 | Video | DJI O4 Wide Air Unit |
@@ -127,8 +127,8 @@ The LED strip is driven from pin A09 (TIM1 CH2) via `LED_STRIP` in Betaflight.
 - [ ] Bind the built-in ELRS receiver to the radio (see [radio setup](radio-setup.md)).
 - [ ] Check the channel order and the switch layout: arm, flight modes, profile switch.
 - [ ] Bind the O4 Wide to the goggles and check the image and OSD.
-- [ ] Check that the transmit power settings follow EU limits: radio and receiver flashed with
-      the EU CE 2400 (LBT) domain, see [radio setup](radio-setup.md#firmware-options).
+- [x] Check that the transmit power settings follow EU limits: radio and receiver flashed with
+      the EU CE 2400 (LBT) domain, see [radio setup](radio-setup.md#firmware-options) (2026-12-09).
 
 ### 5. Configuration
 
