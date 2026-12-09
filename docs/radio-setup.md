@@ -83,6 +83,12 @@ The manual bind procedure above is the fallback when no binding phrase is set.
   Zadig (Options → List All Devices, select STM32 BOOTLOADER only). Update the SD card contents to
   the matching version afterwards. Fallback without drivers: put the firmware in `FIRMWARE/` on
   the SD card and flash from the bootloader (trims outward while powering on).
+- **SD card and voice pack:** EdgeTX Buddy did not write the SD card pack, so it was installed by
+  hand: `bw128x64.zip` from EdgeTX/edgetx-sdcard (the Boxer is not listed by name; it shares the
+  128×64 mono pack with Zorro, TX12 and Pocket) and the `en_gb-libby` voice from
+  EdgeTX/edgetx-sdcard-sounds, both unpacked into the SD card root. The voice folder must be
+  renamed from `SOUNDS/en_gb-libby` to `SOUNDS/en`, otherwise the radio is silent. Check with
+  `edgetx.sdcard.version` in the SD card root.
 - **ELRS, internal module:** WiFi update of the Boxer failed with "Could Not Activate The Firmware"
   (both from the Configurator and the web UI), most likely a partition layout issue. Flashing via
   **EdgeTX Passthrough** over USB worked. On Windows this needs the ST VCP driver (STSW-STM32102);
