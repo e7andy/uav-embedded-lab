@@ -38,7 +38,7 @@ Pavo20 configuration ([factory diff](../config/cinewhoop/betaflight-2025.12.5-fa
 | CH6 | AUX2 | Angle (low), Horizon (mid), Acro (high) | SB (3-position) |
 | CH7 | AUX3 | Beeper (high) | SF |
 | CH8 | AUX4 | Turtle mode / flip over after crash (high) | SD (2-position) |
-| CH9 | AUX5 | Further mode (to verify in the Modes tab) | – |
+| CH9 | AUX5 | LED low: switches the LED strip off (high) | SE |
 
 SC (3-position) is left free for later use, for example blackbox recording or the LED strip.
 
