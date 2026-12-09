@@ -46,12 +46,28 @@ Switch positions on the radio are to be filled in once the mixes are done.
 4. Check in the Betaflight Receiver tab that every stick and switch moves the right channel in the
    right direction.
 
-A binding phrase (flashed into both ends) removes the need for step 2–3 and may be set up later.
+## Firmware options
+
+Both the radio module and every receiver are built with the same options in ExpressLRS
+Configurator, otherwise they will not bind.
+
+| Option | Choice | Reason |
+| --- | --- | --- |
+| Version | 3.6.4 (latest 3.x) | Stays compatible with 3.x receivers; 4.x needs every device moved at once |
+| Regulatory domain | EU CE 2400 (LBT) | Listen Before Talk and max 100 mW EIRP, as required in Sweden/EU. ISM 2400 (FCC) is not permitted here |
+| Binding phrase | Yes (kept in a password manager, never in this repo) | New receivers connect without bind mode |
+
+The factory regulatory domain of the Pavo20 receiver is unknown; many ship with ISM. If binding
+with the factory firmware fails, a domain mismatch is the likely cause.
+
+The manual bind procedure above is the fallback when no binding phrase is set.
 
 | Item | Value |
 | --- | --- |
 | ELRS version, radio | 3.3.1 (internal module, 2026-12-09) |
 | ELRS version, Pavo20 receiver | *to be filled in* |
+| Flashed 3.6.4 LBT + binding phrase, radio | *to be filled in* |
+| Flashed 3.6.4 LBT + binding phrase, Pavo20 receiver | *to be filled in* |
 | Bound | *to be filled in* |
 
 ## Firmware updates
