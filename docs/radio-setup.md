@@ -60,6 +60,7 @@ Configurator, otherwise they will not bind.
 | Version | 3.6.4 (latest 3.x) | Stays compatible with 3.x receivers; 4.x needs every device moved at once |
 | Regulatory domain | EU CE 2400 (LBT) | Listen Before Talk and max 100 mW EIRP, as required in Sweden/EU. ISM 2400 (FCC) is not permitted here |
 | Binding phrase | Yes (kept in a password manager, never in this repo) | New receivers connect without bind mode |
+| Packet rate (Lua, per model) | 250 Hz | Default; more range and robustness. 500 Hz may be tried later for lower latency |
 
 The factory regulatory domain of the Pavo20 receiver is unknown; many ship with ISM. If binding
 with the factory firmware fails, a domain mismatch is the likely cause.
