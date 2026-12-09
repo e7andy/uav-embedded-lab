@@ -21,7 +21,8 @@ number when Model Match is switched on while it is connected, so after flashing 
 receiver, toggle Model Match off and on with the link up.
 
 The Sim model is made as a copy of the Pavo20 model with RF set to Off, so that switches and
-rates trained in the simulator match the real aircraft.
+rates trained in the simulator match the real aircraft (recreated this way on 2026-12-09). Redo the
+copy whenever the Pavo20 model changes.
 
 ## Channel order
 
