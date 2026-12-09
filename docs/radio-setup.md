@@ -64,9 +64,9 @@ The manual bind procedure above is the fallback when no binding phrase is set.
 
 | Item | Value |
 | --- | --- |
-| ELRS version, radio | 3.3.1 (internal module, 2026-12-09) |
+| ELRS version, radio | 3.6.4 (internal module, updated from 3.3.1 on 2026-12-09) |
 | ELRS version, Pavo20 receiver | *to be filled in* |
-| Flashed 3.6.4 LBT + binding phrase, radio | *to be filled in* |
+| Flashed 3.6.4 LBT + binding phrase, radio | 2026-12-09, via EdgeTX Passthrough |
 | Flashed 3.6.4 LBT + binding phrase, Pavo20 receiver | *to be filled in* |
 | Bound | *to be filled in* |
 
@@ -74,6 +74,15 @@ The manual bind procedure above is the fallback when no binding phrase is set.
 
 - **EdgeTX:** flashed with EdgeTX Buddy (buddy.edgetx.org) after backing up the SD card. Update
   the SD card contents to the matching version.
+- **ELRS, internal module:** WiFi update of the Boxer failed with "Could Not Activate The Firmware"
+  (both from the Configurator and the web UI), most likely a partition layout issue. Flashing via
+  **EdgeTX Passthrough** over USB worked. On Windows this needs the ST VCP driver (STSW-STM32102);
+  without it the radio shows up as "Radiomaster Boxer Serial Port" with a warning triangle and the
+  COM port cannot be opened. On the radio: SYS → Hardware → USB-VCP = CLI, the Pavo20 model
+  selected (internal RF on), and "USB Serial (VCP)" chosen when plugging in.
+- **ELRS Lua script:** update after the module. The new ExpressLRS Lua package needs EdgeTX
+  2.12.1+ and ELRS 3.5.4+, and is unpacked into the SD card root; older EdgeTX uses the legacy
+  script in `/SCRIPTS/TOOLS/`.
 - **ELRS:** major versions are not compatible over the air. ELRS 4.x cannot bind with 3.x, so the
   radio module and every receiver must be moved to 4.x together. Until then the radio stays on
   3.x; updating within 3.x (latest 3.6.x) is safe.
