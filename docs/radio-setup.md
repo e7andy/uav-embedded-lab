@@ -1,6 +1,6 @@
 # Radio setup
 
-Setup of the main radio (RadioMaster Boxer, EdgeTX, internal ExpressLRS 2.4 GHz). The spare T8L is
+Setup of the main radio (RadioMaster Boxer, EdgeTX 2.12.6, internal ExpressLRS 2.4 GHz). The spare T8L is
 only used as a USB joystick for the simulator.
 
 ## Models
@@ -77,8 +77,12 @@ The manual bind procedure above is the fallback when no binding phrase is set.
 
 ## Firmware updates
 
-- **EdgeTX:** flashed with EdgeTX Buddy (buddy.edgetx.org) after backing up the SD card. Update
-  the SD card contents to the matching version.
+- **EdgeTX:** updated from the factory 2.8.4-RM-Build to **2.12.6** on 2026-12-09 with EdgeTX
+  Buddy (buddy.edgetx.org) in DFU mode (radio switched off, USB plugged in), after backing up the
+  SD card. On Windows the DFU device "STM32 BOOTLOADER" needs the WinUSB driver, installed with
+  Zadig (Options → List All Devices, select STM32 BOOTLOADER only). Update the SD card contents to
+  the matching version afterwards. Fallback without drivers: put the firmware in `FIRMWARE/` on
+  the SD card and flash from the bootloader (trims outward while powering on).
 - **ELRS, internal module:** WiFi update of the Boxer failed with "Could Not Activate The Firmware"
   (both from the Configurator and the web UI), most likely a partition layout issue. Flashing via
   **EdgeTX Passthrough** over USB worked. On Windows this needs the ST VCP driver (STSW-STM32102);
