@@ -131,7 +131,8 @@ The LED strip is driven from pin A09 (TIM1 CH2) via `LED_STRIP` in Betaflight.
       1000) and switches verified in the Modes tab on 2026-12-09. Layout in
       [radio setup](radio-setup.md#channel-order). The PID profile is fixed in Betaflight, not on a
       switch.
-- [ ] Bind the O4 Wide to the goggles and check the image and OSD.
+- [ ] Bind the O4 Wide to the goggles and check the image and OSD. Activated, updated and bound on
+      2026-12-09; live image OK, OSD still to check.
 - [x] Check that the transmit power settings follow EU limits: radio and receiver flashed with
       the EU CE 2400 (LBT) domain, see [radio setup](radio-setup.md#firmware-options) (2026-12-09).
 
@@ -153,5 +154,12 @@ The LED strip is driven from pin A09 (TIM1 CH2) via `LED_STRIP` in Betaflight.
 
 ## Notes
 
+- 2026-12-09: DJI O4 Wide setup. Use **DJI Assistant 2 (Consumer Drones Series)**; the plain
+  "DJI Assistant 2 (Updates discontinued)" does not support the O4. Firmware updates work over the
+  air unit's own USB-C port alone, but **activation needs the air unit powered by the battery**;
+  without it no activation prompt appears and the goggles show "Air unit not activated" with no
+  image after linking. Linking: goggles menu Status → Switch → O4 Air Unit, then the link button
+  on both (Goggles 3: hold the power button until it beeps). Point a fan at the drone while powered
+  on the bench.
 - 2026-12-08: The NightFire LED strip was too long for the frame and overlapped, so it was
   shortened at the far end (away from the connector) to fit.
