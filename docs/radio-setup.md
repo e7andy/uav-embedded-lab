@@ -15,7 +15,8 @@ selected on the radio.
 | Pavo20 | CRSF, CH1–16 | 1 | [Cinewhoop](02-build-cinewhoop.md) |
 | *(5")* | CRSF, CH1–16 | 2 (planned) | 5" freestyle, spring 2027 |
 
-Model Match is enabled in the ELRS Lua script (2026-12-09). The receiver stores the receiver
+Model Match is enabled in the ELRS Lua script and verified on 2026-12-09: with the Sim model
+selected the Pavo20 receiver drops the link, with the Pavo20 model it reconnects. The receiver stores the receiver
 number when Model Match is switched on while it is connected, so after flashing or binding a new
 receiver, toggle Model Match off and on with the link up.
 
