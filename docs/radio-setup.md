@@ -40,8 +40,8 @@ Pavo20 configuration ([factory diff](../config/cinewhoop/betaflight-2025.12.5-fa
 | CH7 | AUX3 | Beeper (high) | SF |
 | CH8 | AUX4 | Turtle mode / flip over after crash (high) | SD (2-position) |
 | CH9 | AUX5 | LED low: switches the LED strip off (high) | SE |
+| CH10 | AUX6 | Rate profile selection: 1 (A1, throttle limit) / 2 (A3, no limit) / 3 (copy of 1) | SC (3-position) |
 
-SC (3-position) is left free for later use, for example blackbox recording or the LED strip.
 
 ## Binding
 

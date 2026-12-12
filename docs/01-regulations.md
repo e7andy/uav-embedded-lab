@@ -42,9 +42,10 @@ whatever certificate the pilot holds.
 The estimated top speed of the cinewhoop is 60–90 km/h, above the 19 m/s (~68 km/h) limit for
 privately built drones in A1. This is handled in the flight controller configuration:
 
-- **Profile 1 (A1):** throttle limit set so that top speed stays below 19 m/s.
-- **Profile 2 (A3):** no limit.
-- Profile selection on a switch on the radio.
+- **Rate profile 1 (A1):** throttle limit set so that top speed stays below 19 m/s (start value
+  Scale 70 %, to be verified). Rate profile 3 is a copy of profile 1.
+- **Rate profile 2 (A3):** no limit.
+- Profile selection on switch SC on the radio; the active profile is shown in the OSD.
 
 The chosen limit and the test that verifies it are documented in `config/cinewhoop/`.
 

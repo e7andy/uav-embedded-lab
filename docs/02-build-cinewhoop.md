@@ -144,8 +144,14 @@ The LED strip is driven from pin A09 (TIM1 CH2) via `LED_STRIP` in Betaflight.
       rate profile 1, rates type Actual, same center sensitivity, max rate and expo as in Liftoff.
 - [x] Motor direction and order checked with props off (2026-12-12). All four motors spin in the
       right position and direction in the Betaflight Motors tab and report RPM (bidirectional DShot).
-- [ ] Profile 1 with throttle limit for A1 (below 19 m/s), profile 2 without limit
-      (see [01 – Regulations](01-regulations.md)).
+- [x] Profile 1 with throttle limit for A1 (below 19 m/s), profile 2 without limit
+      (see [01 – Regulations](01-regulations.md)) (2026-12-12). Implemented as **rate profiles**,
+      since the PID profiles hold the O4 / O4 Pro tunes: rate profiles 1 and 3 with throttle limit
+      Scale 70 % (A1), rate profile 2 without limit (A3). Selected with SC (CH10 / AUX6) through
+      Rate Profile Selection in the Adjustments tab (needs Expert Mode). The OSD shows
+      `PID profile-rate profile`, for example `2-1`.
+- [ ] Verify that rate profile 1 stays below 19 m/s, for example from blackbox RPM, and adjust
+      the 70 % limit if needed.
 - [x] OSD: battery voltage per cell, flight time, link quality (2026-12-12). Average cell voltage
       added next to the total voltage; the rest was in the factory layout.
 - [x] Blackbox logging enabled (2026-12-12): onboard flash, 16 MB.
