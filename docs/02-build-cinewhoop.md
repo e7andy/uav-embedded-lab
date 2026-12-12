@@ -163,7 +163,8 @@ The LED strip is driven from pin A09 (TIM1 CH2) via `LED_STRIP` in Betaflight.
 ### 6. Before the first flight
 
 - [ ] Operator ID fitted on the frame (public part only).
-- [ ] Take-off weight with battery and air unit: ___ g.
+- [x] Take-off weight with battery and air unit: 138 g (2026-12-12), with a LAVA II 580 mAh pack.
+      Well below 250 g.
 - [x] Failsafe tested with props off: switch off the radio and check that the motors stop
       (2026-12-12). Armed on the bench, radio switched off: motors stopped (failsafe procedure Drop).
 - [ ] First hover indoors, then save the blackbox log in `logs/`.

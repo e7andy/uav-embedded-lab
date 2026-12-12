@@ -23,7 +23,7 @@ That decides which open subcategory they can fly in.
 | Aircraft | Take-off mass (est.) | Subcategory | Conditions |
 | --- | --- | --- | --- |
 | 5" freestyle quad | ~630 g | **A3** | Far from uninvolved people, at least 150 m from residential, commercial, industrial and recreational areas. |
-| 2.2" cinewhoop | ~135 g | **A1** or **A3** | A1 only with max speed below 19 m/s. A3 otherwise. |
+| 2.2" cinewhoop | 138 g (measured) | **A1** or **A3** | A1 only with max speed below 19 m/s. A3 otherwise. |
 | Visuo XS809HW (toy) | 158 g | A1 | Camera drone, operator ID required. |
 
 Common to all outdoor flights: max 120 m above ground, visual line of sight
