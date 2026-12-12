@@ -141,7 +141,8 @@ The LED strip is driven from pin A09 (TIM1 CH2) via `LED_STRIP` in Betaflight.
 ### 5. Configuration
 
 - [ ] Rates from the simulator (see [04 – Simulator training](04-simulator-training.md)).
-- [ ] Motor direction and order checked with props off.
+- [x] Motor direction and order checked with props off (2026-12-12). All four motors spin in the
+      right position and direction in the Betaflight Motors tab and report RPM (bidirectional DShot).
 - [ ] Profile 1 with throttle limit for A1 (below 19 m/s), profile 2 without limit
       (see [01 – Regulations](01-regulations.md)).
 - [ ] OSD: battery voltage per cell, flight time, link quality.
