@@ -55,6 +55,9 @@ ten cycles. The charger shows it only during a balance charge. Readings vary by 
 
 Measurements go in `test-data/YYYY-MM-DD-battery-intake/`.
 
+Every cinewhoop pack carries the operator ID label (public part only), since there is no room
+on the frame. Label new packs before their first flight.
+
 ## Charging
 
 - **Always balance charge.** Both the discharge lead and the balance lead are connected.

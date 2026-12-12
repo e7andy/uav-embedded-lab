@@ -162,7 +162,10 @@ The LED strip is driven from pin A09 (TIM1 CH2) via `LED_STRIP` in Betaflight.
 
 ### 6. Before the first flight
 
-- [ ] Operator ID fitted on the frame (public part only).
+- [x] Operator ID fitted (public part only) (2026-12-12). There is no room on the frame, so it is
+      on every battery (B3-01 – B3-04). Transportstyrelsen accepts marking inside the battery
+      compartment when the airframe is too small; a small extra label or QR code on the frame
+      would remove any doubt. New batteries must be labelled before use.
 - [x] Take-off weight with battery and air unit: 138 g (2026-12-12), with a LAVA II 580 mAh pack.
       Well below 250 g.
 - [x] Failsafe tested with props off: switch off the radio and check that the motors stop
