@@ -156,6 +156,10 @@ The LED strip is driven from pin A09 (TIM1 CH2) via `LED_STRIP` in Betaflight.
       added next to the total voltage; the rest was in the factory layout.
 - [x] Blackbox logging enabled (2026-12-12): onboard flash, 16 MB.
 
+- [x] Save the configured setup with `diff all` (2026-12-12):
+      [betaflight-2025.12.5.txt](../config/cinewhoop/betaflight-2025.12.5.txt), next to the
+      [factory diff](../config/cinewhoop/betaflight-2025.12.5-factory.txt).
+
 ### 6. Before the first flight
 
 - [ ] Operator ID fitted on the frame (public part only).
