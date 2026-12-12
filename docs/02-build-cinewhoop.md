@@ -145,8 +145,9 @@ The LED strip is driven from pin A09 (TIM1 CH2) via `LED_STRIP` in Betaflight.
       right position and direction in the Betaflight Motors tab and report RPM (bidirectional DShot).
 - [ ] Profile 1 with throttle limit for A1 (below 19 m/s), profile 2 without limit
       (see [01 – Regulations](01-regulations.md)).
-- [ ] OSD: battery voltage per cell, flight time, link quality.
-- [ ] Blackbox logging enabled.
+- [x] OSD: battery voltage per cell, flight time, link quality (2026-12-12). Average cell voltage
+      added next to the total voltage; the rest was in the factory layout.
+- [x] Blackbox logging enabled (2026-12-12): onboard flash, 16 MB.
 
 ### 6. Before the first flight
 
