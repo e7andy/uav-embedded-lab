@@ -131,8 +131,10 @@ The LED strip is driven from pin A09 (TIM1 CH2) via `LED_STRIP` in Betaflight.
       1000) and switches verified in the Modes tab on 2026-12-09. Layout in
       [radio setup](radio-setup.md#channel-order). The PID profile is fixed in Betaflight, not on a
       switch.
-- [ ] Bind the O4 Wide to the goggles and check the image and OSD. Activated, updated and bound on
-      2026-12-09; live image OK, OSD still to check.
+- [x] Bind the O4 Wide to the goggles and check the image and OSD. Activated, updated and bound on
+      2026-12-09; live image OK. OSD checked 2026-12-12 with the factory layout: battery voltage,
+      current, mAh drawn, link quality (shown as `RF mode:LQ`, for example `7:98`), RSSI, flight
+      timer and flight mode (follows SB).
 - [x] Check that the transmit power settings follow EU limits: radio and receiver flashed with
       the EU CE 2400 (LBT) domain, see [radio setup](radio-setup.md#firmware-options) (2026-12-09).
 
