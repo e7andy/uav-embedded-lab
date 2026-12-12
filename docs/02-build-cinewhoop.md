@@ -63,7 +63,7 @@ cut-outs in the top plate; the LED controller board sits at the rear.*
 | Pads `5V G T1 R1` | Right edge | UART1 with 5 V and GND, free (not assigned in Betaflight) |
 | `GND` and one further pad | Lower right edge | Ground and a supply pad (label unclear, *to verify*) |
 | Twisted red/yellow/black lead | Red/black on the battery pads, yellow on a signal pad | Power and control signal to the LED controller board (*to verify* which pad) |
-| LED controller board, buttons `K1 M&S` and `K2 C&B` | Rear of the top side | NightFire LED strip; presumably mode/speed and colour/brightness |
+| LED controller board, buttons `K1 M&S` and `K2 C&B` | Rear of the top side | NightFire controller: K1 long press = mode, short = speed; K2 long press = brightness, short = colour (incl. off). 10 modes, one of them Betaflight Mode |
 | Electrolytic capacitor | Bottom side | Damps voltage spikes from the motors |
 | Buzzer | Bottom side | Alarm and lost-model beeper |
 | Thin red wire | Front of the bottom side | Antenna for the built-in ELRS receiver (*to verify*) |
@@ -172,5 +172,8 @@ The LED strip is driven from pin A09 (TIM1 CH2) via `LED_STRIP` in Betaflight.
   image after linking. Linking: goggles menu Status → Switch → O4 Air Unit, then the link button
   on both (Goggles 3: hold the power button until it beeps). Point a fan at the drone while powered
   on the bench.
+- 2026-12-12: The NightFire controller runs its own effects and is set with K1/K2. Only in its
+  Betaflight Mode does the strip follow the flight controller (and LEDLOW on SE); that mode is not
+  used for now.
 - 2026-12-08: The NightFire LED strip was too long for the frame and overlapped, so it was
   shortened at the far end (away from the connector) to fit.
