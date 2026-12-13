@@ -28,4 +28,24 @@ onboard flash. It holds 17 log sessions, including bench arming from the configu
 the flash was full when it was read out, so the last hover may be cut short. The flash was to be
 erased after the download.
 
-Analysis (gyro noise, motor output, voltage sag) still to be done in Blackbox Explorer.
+## Quick analysis
+
+Per-session summary made with the `orangebox` parser (sessions 5–17 shown; 1–4 are short bench
+sessions). Motor output is 0–2047, voltage is the pack voltage (3S).
+
+| Session | Length | Max throttle | Voltage | Mean motor output | Comment |
+| --- | --- | --- | --- | --- | --- |
+| 7 | 82 s | 1644 | 12.70 → 11.02 V | 371–636 | Flight |
+| 9 | 66 s | 1593 | 12.79 → 10.65 V | 378–888 | Flight |
+| 11 | 9 s | 1000 | 12.14 → 9.85 V | 453–531 | Throttle at zero but motors at 100 %: the bench I-term wind-up without props |
+| 13 | 56 s | 1276 | 11.64 → 10.13 V | ~260 | Low throttle |
+| 16 | 73 s | 1501 | 12.77 → 9.71 V | 613–677 | Flight |
+
+Observations:
+
+- Hover needs roughly 25–35 % motor output, which leaves plenty of headroom.
+- Gyro noise is low (standard deviation of a few tens of raw units in flight), with no sign of
+  vibration problems.
+- Voltage sags to about 3.2–3.3 V per cell at the lowest points under load. The packs recover
+  afterwards, but landing at about 3.5 V per cell (resting) protects them.
+- All four motors reach 100 % in several sessions: punches on take-off, plus the bench wind-up.
