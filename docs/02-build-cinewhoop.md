@@ -5,7 +5,7 @@ build in the spring. It arrives as a PNP kit (plug and play, no camera or video 
 so the build is about fitting the digital video system, wiring, configuration and verification
 rather than soldering a frame from scratch.
 
-> **Status:** parts delivered 2026-11, inspection started.
+> **Status:** built and configured; first hover indoors 2026-12-13.
 
 ## Platform
 
@@ -170,7 +170,9 @@ The LED strip is driven from pin A09 (TIM1 CH2) via `LED_STRIP` in Betaflight.
       Well below 250 g.
 - [x] Failsafe tested with props off: switch off the radio and check that the motors stop
       (2026-12-12). Armed on the bench, radio switched off: motors stopped (failsafe procedure Drop).
-- [ ] First hover indoors, then save the blackbox log in `logs/`.
+- [ ] First hover indoors, then save the blackbox log in `logs/`. Hover done 2026-12-13 (Angle
+      mode, rate profile 1): fairly stable, correct response on roll, pitch, yaw and throttle.
+      Blackbox log still to be saved.
 
 ## Notes
 
