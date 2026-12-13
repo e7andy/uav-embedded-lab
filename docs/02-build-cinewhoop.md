@@ -170,9 +170,9 @@ The LED strip is driven from pin A09 (TIM1 CH2) via `LED_STRIP` in Betaflight.
       Well below 250 g.
 - [x] Failsafe tested with props off: switch off the radio and check that the motors stop
       (2026-12-12). Armed on the bench, radio switched off: motors stopped (failsafe procedure Drop).
-- [ ] First hover indoors, then save the blackbox log in `logs/`. Hover done 2026-12-13 (Angle
-      mode, rate profile 1): fairly stable, correct response on roll, pitch, yaw and throttle.
-      Blackbox log still to be saved.
+- [x] First hover indoors, then save the blackbox log in `logs/` (2026-12-13). Angle mode, rate
+      profile 1: stable, correct response on roll, pitch, yaw and throttle. Log and notes in
+      [logs/2026-12-13-cinewhoop-first-hover](../logs/2026-12-13-cinewhoop-first-hover/NOTES.md).
 
 ## Notes
 
