@@ -26,7 +26,7 @@ millimetres for the first digit pair and millimetres for the rest.
 
 | Pack | Capacity | Voltage | Condition | Decision |
 | --- | --- | --- | --- | --- |
-| #1 | 900 mAh | 3.91 V | **Slightly swollen** | Retired, to be recycled |
+| #1 | 900 mAh | 3.91 V | **Slightly swollen** | Retired, recycled 2026-12 |
 | #2 | 1200 mAh | 4.03 V | OK | In use |
 | #3 | 1200 mAh | 4.09 V | OK | In use |
 | #4 | 1200 mAh | 3.94 V | OK | In use |
@@ -60,7 +60,8 @@ voltages are left for the teardown.
 
 ## Actions
 
-- #1: connectors taped, stored on a non-flammable surface, handed in for battery recycling.
+- #1: connectors taped, stored on a non-flammable surface, and handed in for battery recycling
+  (done by 2026-12-13). The pack no longer exists.
 - #2–#6: inspected for swelling at every charge, kept at storage voltage when not in use.
   Handled according to [battery handling](../../docs/battery-handling.md).
 

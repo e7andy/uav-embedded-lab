@@ -22,7 +22,8 @@ compare it with a proper STM32-based flight controller running open firmware.
 ## Safety first
 
 - [x] Inspect the battery for swelling or damage. A swollen pack is **not** charged; it is
-      discharged and recycled. Done 2026-11-13: the 900 mAh pack was slightly swollen and is retired.
+      discharged and recycled. Done 2026-11-13: the 900 mAh pack was slightly swollen and is retired;
+      it has since been recycled.
 - [x] Measure the resting cell voltage: 3.76–4.09 V on all six packs. Below 3.0 V the pack is
       considered unsafe to charge. See
       [test-data/2026-11-13-visuo-xs809hw-batteries](../test-data/2026-11-13-visuo-xs809hw-batteries/NOTES.md).
