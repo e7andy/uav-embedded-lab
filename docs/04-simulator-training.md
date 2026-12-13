@@ -51,12 +51,13 @@ Total time is accumulated play time in Liftoff (from Steam). Race times are as s
 | Date | Total time | Track | Settings | Result | Notes |
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-24 | 9.8 h | Short Circuit – 01 – Pole Position | 120 / 500 / 0.40, camera 10° | 6:34.504 (race, 2 laps) | Completed with a few crashes |
+| 2026-12-13 | 13.5 h | Short Circuit – 01 – Pole Position | 120 / 500 / 0.40, camera 10° | 3:19.902 (race, 2 laps) | Time roughly halved. Fifth race won against bots |
 
 ## Next steps
 
 1. Complete Pole Position without crashes, then lower the time.
 2. Slow freestyle around obstacles in Liftoff: Micro Drones, as preparation for indoor flights
    with the cinewhoop.
-3. Transfer the rates to Betaflight on both aircraft.
+3. Transfer the rates to Betaflight on both aircraft (cinewhoop done 2026-12-12).
 4. Simulator flights with the main radio once it has been configured, with the same rates and
    switch layout as for the real aircraft (arm, flight mode, the A1 speed-limit profile).
