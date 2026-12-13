@@ -176,6 +176,10 @@ The LED strip is driven from pin A09 (TIM1 CH2) via `LED_STRIP` in Betaflight.
 
 ## Notes
 
+- 2026-12-13: Landing. With airmode on, the motors spin up when the drone touches the ground
+  (the PID loop keeps authority at zero throttle and fights the ground contact). Technique that
+  works: descend slowly, cut throttle a few centimetres above the ground and disarm at touchdown.
+  Airmode on a switch was considered and not needed.
 - 2026-12-09: DJI O4 Wide setup. Use **DJI Assistant 2 (Consumer Drones Series)**; the plain
   "DJI Assistant 2 (Updates discontinued)" does not support the O4. Firmware updates work over the
   air unit's own USB-C port alone, but **activation needs the air unit powered by the battery**;
