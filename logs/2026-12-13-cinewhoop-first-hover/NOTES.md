@@ -7,7 +7,7 @@
 | Configuration | [betaflight-2025.12.5.txt](../../config/cinewhoop/betaflight-2025.12.5.txt) |
 | PID / rate profile | 2 (DJI O4) / 1 (A1, throttle limit 70 %) |
 | Flight mode | Angle |
-| Battery | LAVA II 3S 580 mAh LiHV, charged to 4.35 V/cell |
+| Battery | B3-04 (LAVA II 3S 580 mAh LiHV), charged to 4.35 V/cell; 11.68 V resting after landing |
 | Props | Gemfan 2218, props in |
 | Conditions | Indoors, line of sight (no goggles) |
 
