@@ -28,21 +28,38 @@ A LiHV pack can be charged in LiPo mode (it will just hold less charge), but a L
 ## Labelling and log
 
 Every flight pack gets an ID written on the pack, for example `B6-01` for the first 6S pack and
-`B3-01` for the first 3S pack. The log below records each pack's history, so that a pack that
+`B3-01` for the first 3S pack. The log below records each pack's condition, so that a pack that
 degrades can be identified and retired.
 
-| ID | Chemistry | Cells | Capacity | Bought | Cycles | Internal resistance per cell (new) | Status |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| B3-01 | LiHV | 3S | 580 mAh | 2026-11 | 0 | 40 / 33 / 34 mΩ | In use |
-| B3-02 | LiHV | 3S | 580 mAh | 2026-11 | 0 | 44 / 51 / 43 mΩ | In use |
-| B3-03 | LiHV | 3S | 580 mAh | 2026-11 | 0 | 28 / 47 / 40 mΩ | In use |
-| B3-04 | LiHV | 3S | 580 mAh | 2026-11 | 0 | 25 / 29 / 37 mΩ | In use |
+| ID | Chemistry | Cells | Capacity | Bought | Internal resistance per cell (new) | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| B3-01 | LiHV | 3S | 580 mAh | 2026-11 | 40 / 33 / 34 mΩ | In use |
+| B3-02 | LiHV | 3S | 580 mAh | 2026-11 | 44 / 51 / 43 mΩ | In use |
+| B3-03 | LiHV | 3S | 580 mAh | 2026-11 | 28 / 47 / 40 mΩ | In use |
+| B3-04 | LiHV | 3S | 580 mAh | 2026-11 | 25 / 29 / 37 mΩ | In use |
 
 Intake checks: [B3-01 – B3-04](../test-data/2026-11-19-cinewhoop-battery-intake/NOTES.md).
 
-Internal resistance is measured with the charger when the pack is new and then about every
-ten cycles. The charger shows it only during a balance charge. Readings vary by up to about
-10 mΩ between attempts, so two readings are taken and averaged. A clear rise, or one cell that differs from the others, is a sign of wear.
+### What is logged
+
+Exact cycle counts are not tracked: internal resistance (IR) says more about a pack's condition
+than the number of cycles. The log is kept light so that it is actually kept:
+
+- **IR now and then**, about every tenth charge or once a month. The charger shows it only during
+  a balance charge. Readings vary by up to about 10 mΩ between attempts, so take two readings and
+  average them.
+- **Always log anomalies:** a crash, swelling, a pack that got hot, a flight that ended unusually
+  early, or one cell that differs clearly from the others.
+- **Approximate use** is enough, for example "about 20 cycles".
+
+Warning signs: IR clearly above the value when new (for example doubled), or one cell drifting
+away from the others. Such a pack is on its way out.
+
+### Condition log
+
+| Date | ID | IR per cell | Approx. cycles | Note |
+| --- | --- | --- | --- | --- |
+| 2026-12-13 | – | – | 1 | First flights. Resting voltage after landing 11.68 V (3.89 V/cell). |
 
 ## Receiving new batteries
 
