@@ -10,7 +10,7 @@ Transportstyrelsen (the Swedish Transport Agency). All flying is planned in the 
 | UAS operator registration | Done | 2026-10-27 | Registered as a private operator via Transportstyrelsen's e-service (Drönarsidan). Renewed yearly. |
 | Operator ID on Visuo XS809HW | Done | 2026-10-27 | Public part of the ID only, see below. |
 | Operator ID on 5" quad | To do | | When built. |
-| Operator ID on cinewhoop | To do | | When delivered. |
+| Operator ID on cinewhoop | Done | 2026-12-12 | On the battery strap and on every battery, since there is no room on the frame. See below. |
 | Remote pilot certificate A1/A3 | To do | | Online training and theory test. Required for the 5" quad (> 250 g). |
 | Remote pilot certificate A2 | To do | | Not required for these aircraft, taken for the competence. |
 | Liability insurance | To do | | Via club membership, see below. |
@@ -54,6 +54,9 @@ The chosen limit and the test that verifies it are documented in `config/cinewho
 - The operator ID is shown **legibly and durably** on every drone with a camera.
 - Only the **public part** is displayed. The three secret characters after the hyphen
   are never shown on the aircraft, in photos or in this repository.
+- On aircraft too small for a visible mark on the fuselage, Transportstyrelsen accepts the mark
+  inside the battery compartment if it is accessible. The cinewhoop has no compartment, so the ID
+  is on the battery strap (which stays on the frame) and on every battery.
 
 ## Insurance
 
