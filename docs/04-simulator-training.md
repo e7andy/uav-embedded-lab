@@ -48,10 +48,10 @@ configuration (`config/`) so that the real aircraft respond like the simulator.
 Total time is accumulated play time in Liftoff (from Steam). Race times are as shown by Liftoff
 (minutes:seconds.milliseconds). A race is two laps of the track.
 
-| Date | Total time | Track | Settings | Result | Notes |
-| --- | --- | --- | --- | --- | --- |
-| 2026-11-24 | 9.8 h | Short Circuit – 01 – Pole Position | 120 / 500 / 0.40, camera 10° | 6:34.504 (race, 2 laps) | Completed with a few crashes |
-| 2026-12-13 | 13.5 h | Short Circuit – 01 – Pole Position | 120 / 500 / 0.40, camera 10° | 3:19.902 (race, 2 laps) | Time roughly halved. Fifth race won against bots |
+| Date | Total time | Track | Settings | Radio | Result | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2026-11-24 | 9.8 h | Short Circuit – 01 – Pole Position | 120 / 500 / 0.40, camera 10° | T8L | 6:34.504 (race, 2 laps) | Completed with a few crashes |
+| 2026-12-13 | 13.5 h | Short Circuit – 01 – Pole Position | 120 / 500 / 0.40, camera 10° | T8L | 3:19.902 (race, 2 laps) | Time roughly halved. Fifth race won against bots |
 
 ## Next steps
 
