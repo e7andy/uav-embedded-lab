@@ -150,8 +150,14 @@ The LED strip is driven from pin A09 (TIM1 CH2) via `LED_STRIP` in Betaflight.
       Scale 70 % (A1), rate profile 2 without limit (A3). Selected with SC (CH10 / AUX6) through
       Rate Profile Selection in the Adjustments tab (needs Expert Mode). The OSD shows
       `PID profile-rate profile`, for example `2-1`.
-- [ ] Verify that rate profile 1 stays below 19 m/s, for example from blackbox RPM, and adjust
-      the 70 % limit if needed.
+- [ ] Verify that rate profile 1 stays below 19 m/s and adjust the 70 % limit if needed. Plan:
+      borrow the 5" quad's GPS (7.5 g) for a few measurement flights instead of carrying one
+      permanently:
+    - [ ] Solder a small connector to the UART1 pads (`5V G T1 R1`), matching the GPS cable:
+          GPS TX → R1, GPS RX → T1.
+    - [ ] Betaflight: GPS on UART1 in the Ports tab, GPS enabled, speed element in the OSD.
+    - [ ] Fly several seconds of full throttle in rate profile 1 on a long straight, both
+          directions (wind), and read the top speed from the OSD or the blackbox log.
 - [x] OSD: battery voltage per cell, flight time, link quality (2026-12-12). Average cell voltage
       added next to the total voltage; the rest was in the factory layout.
 - [x] Blackbox logging enabled (2026-12-12): onboard flash, 16 MB.
