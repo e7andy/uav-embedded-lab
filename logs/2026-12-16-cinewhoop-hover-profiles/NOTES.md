@@ -7,10 +7,10 @@ bench sessions. This log was recorded on an erased flash.
 | --- | --- |
 | Aircraft | BetaFPV Pavo20 Pro II with DJI O4 Wide, 138 g take-off weight |
 | Firmware | Betaflight 2025.12.5, target `BETAFPVF435` |
-| Configuration | [betaflight-2025.12.5.txt](../../config/cinewhoop/betaflight-2025.12.5.txt) plus rate profile 3 "SLOW" (not yet in the saved diff) |
+| Configuration | [betaflight-2025.12.5.txt](../../config/cinewhoop/betaflight-2025.12.5.txt) (saved 2026-12-16) |
 | PID profile | 2 (DJI O4) |
 | Flight mode | Angle |
-| Battery | LAVA II 3S 580 mAh LiHV, one pack for all sessions |
+| Battery | B3-01 (LAVA II 3S 580 mAh LiHV), one pack for all sessions; 4.00 V/cell resting afterwards |
 | Props | Gemfan 2218, props in |
 | Conditions | Indoors, line of sight |
 

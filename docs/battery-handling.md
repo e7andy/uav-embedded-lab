@@ -59,6 +59,7 @@ away from the others. Such a pack is on its way out.
 
 | Date | ID | IR per cell | Approx. cycles | Note |
 | --- | --- | --- | --- | --- |
+| 2026-12-16 | B3-01 | – | 1 | Six short hover sessions back to back. 4.00 V/cell resting afterwards, stored at 3.85 V/cell. |
 | 2026-12-13 | B3-04 | – | 1 | First flights. Resting voltage after landing 11.68 V (3.89 V/cell). |
 
 ## Receiving new batteries
