@@ -23,7 +23,7 @@ flown indoors, which is closer to how the cinewhoop will be flown at first.
 | Center sensitivity | 120 °/s | Same for roll, pitch and yaw |
 | Max rate | 500 °/s | Same for all axes. Calm beginner rates. |
 | Expo | 0.40 | Same for all axes |
-| Camera angle | 10° | Low, suited to slow flying and to the cinewhoop |
+| Camera angle | 30° (from 2026-12-18) | Raised step by step as speed increased: 10° at the start, 15° from 2026-12-13, 30° from 2026-12-18. The cinewhoop camera sits at about 10° |
 
 Liftoff's rate model corresponds to Betaflight's *Actual* rates type: center sensitivity,
 max rate and expo map directly. The same values are to be set in the flight controller
@@ -52,9 +52,9 @@ Total time is accumulated play time in Liftoff (from Steam). Race times are as s
 | Date | Total time | Track | Settings | Radio | Result | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2026-11-24 | 9.8 h | Short Circuit – 01 – Pole Position | 120 / 500 / 0.40, camera 10° | T8L | 6:34.504 (race, 2 laps) | Completed with a few crashes |
-| 2026-12-13 | 13.5 h | Short Circuit – 01 – Pole Position | 120 / 500 / 0.40, camera 10° | T8L | 3:19.902 (race, 2 laps) | Time roughly halved. Fifth race won against bots |
-| 2026-12-18 | 16 h | Short Circuit – 01 – Pole Position | 120 / 500 / 0.40, camera 10° | T8L | 2:25.553 (race, 2 laps) | 54 s faster than the previous best |
-| 2026-12-18 | 16 h | The Pit – 01 – Way down in the hole | 120 / 500 / 0.40, camera 10° | T8L | 6:29.072 (race, 1 lap) | First time on this track; precision flying through gates |
+| 2026-12-13 | 13.5 h | Short Circuit – 01 – Pole Position | 120 / 500 / 0.40, camera 15° | T8L | 3:19.902 (race, 2 laps) | Time roughly halved. Fifth race won against bots |
+| 2026-12-18 | 16 h | Short Circuit – 01 – Pole Position | 120 / 500 / 0.40, camera 30° | T8L | 2:25.553 (race, 2 laps) | 54 s faster than the previous best |
+| 2026-12-18 | 16 h | The Pit – 01 – Way down in the hole | 120 / 500 / 0.40, camera 30° | T8L | 6:29.072 (race, 1 lap) | First time on this track; precision flying through gates |
 
 ## Next steps
 
