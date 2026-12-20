@@ -79,11 +79,21 @@ survives. The resistors do not protect against battery voltage.
 
 For UART, GPS and receiver ports on the flight controller:
 
-1. Solder the open wires of the JST-SH cable to a short piece of pin header, one wire per pin.
+1. Solder all six open wires of the JST-SH cable to a 6-pin piece of pin header, one wire per
+   pin, keeping the connector's pin order. Keep the plastic carrier on the header and solder to
+   the short side of the pins. Mark pin 1.
 2. Heat-shrink each joint.
-3. Isolate the supply wire (5 V or 4.5 V) and leave it unconnected. Only signals and GND go to
-   the breadboard.
-4. Check the pinout against the flight controller manual before soldering.
+3. Check continuity from each pin of the connector to its header pin with the multimeter, and
+   that neighbouring pins are not shorted. The wire colours follow no standard.
+
+JST-SH has no standard pinout: the port it plugs into decides which pin carries power. A flight
+controller UART or GPS port often has 5 V, while the DJI air unit connector carries battery
+voltage (12.6 V on 3S). So no wire is isolated in advance. Instead, for every new source:
+
+1. Find the pinout from the board's silkscreen or manual, or measure each pin against GND with
+   the source powered.
+2. On the breadboard, wire only GND and the signals to be measured on to the Pico. Rows that
+   carry 5 V or battery voltage stay unconnected.
 
 Plugging the adapter into a port replaces the device that normally sits there. To capture
 traffic between the flight controller and a device, measure on the pads with test clips, or
