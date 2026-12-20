@@ -64,6 +64,14 @@ Setup that works on Windows (2026-12-20):
 
 ## Build
 
+Built and working on 2026-12-20.
+
+![The finished logic analyser](images/logic-analyser-built.jpg)
+
+*The finished analyser: Pico H on the breadboard with the GP0–GP1 trigger bridge and GND to the
+rail, eight probe leads with the 330 Ω resistors inside the heat-shrink, two plain leads, the
+micro test clips, and the JST-SH adapter on a 6-pin header.*
+
 ### 1. Probe leads with series resistors
 
 Each signal lead has a 330 Ω resistor built into the cable, so the protection follows the lead
