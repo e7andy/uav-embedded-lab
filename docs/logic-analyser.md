@@ -47,6 +47,20 @@ Two options, both free:
 
 Flashing: hold BOOTSEL, connect USB, release. The Pico mounts as a drive; copy the `.uf2` file to it.
 
+**Chosen: gusmanb/logicanalyzer** (release 5.1, firmware for the plain Pico / RP2040), with GP0 and
+GP1 (physical pins 1 and 2) bridged on the breadboard.
+
+The capture program loads the sigrok protocol decoders through Python. Without a usable Python it
+shows "Cannot load Sigrok decoders" at start-up; captures still work, only decoding is missing.
+Setup that works on Windows (2026-12-20):
+
+- Python from python.org or the Python install manager, not the Microsoft Store.
+- Python **3.13**. 3.15 was installed first and did not load; install 3.13 alongside with
+  `py install 3.13`.
+- A `python.cfg` file next to the LogicAnalyzer executable, holding the full path to the DLL,
+  for example `C:\Users\<user>\AppData\Local\Python\pythoncore-3.13-64\python313.dll`.
+- If loading still fails, the program writes `PythonInitLog` with the reason.
+
 ## Build
 
 ### 1. Probe leads with series resistors
