@@ -47,8 +47,9 @@ Two options, both free:
 
 Flashing: hold BOOTSEL, connect USB, release. The Pico mounts as a drive; copy the `.uf2` file to it.
 
-**Chosen: gusmanb/logicanalyzer** (release 5.1, firmware for the plain Pico / RP2040), with GP0 and
-GP1 (physical pins 1 and 2) bridged on the breadboard.
+**Chosen: gusmanb/logicanalyzer**, with GP0 and GP1 (physical pins 1 and 2) bridged on the
+breadboard. Installed 2026-12-20: LogicAnalyzer software 6.0.1; the Pico reports itself as
+`LOGIC_ANALYZER_PICO_V6_0` on its USB serial port.
 
 The capture program loads the sigrok protocol decoders through Python. Without a usable Python it
 shows "Cannot load Sigrok decoders" at start-up; captures still work, only decoding is missing.
