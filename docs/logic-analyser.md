@@ -231,9 +231,19 @@ The large edge rings P0 and GND take crocodile clips or the micro test clips.
 
 1. Give channel 1 a name in the capture settings, for example `TX`. The sigrok decoders in
    LogicAnalyzer 6.0.1 only list named channels; an unnamed channel cannot be picked as RX or TX.
-2. Sample rate at least 1 MHz (8–10 samples per bit at 115200 baud is plenty). A padded line
-   takes about 2.8 ms, so at 1 MHz use 200 pre-samples and at least 4 000 post-samples. Raise
-   the post-samples in proportion with the sample rate, or the line is cut short.
+2. Recommended capture: **2 MHz, 400 pre-samples, 8 000 post-samples** (0.2 ms idle before the
+   start bit, 4 ms after the trigger for the 2.8 ms line). Keep at least 8, preferably about 16,
+   samples per bit; UART resynchronises on every start bit, so the rate need not be exact.
+   1.8432 MHz (16 × 115200) gives exactly 16 samples per bit if the software accepts any
+   frequency. Scale the post-samples with the sample rate, or the line is cut short; a much
+   longer capture only adds idle time.
+
+   | Sample rate | Samples per bit at 115200 baud | Use |
+   | --- | --- | --- |
+   | 1 MHz | 8.7 | Works, little margin |
+   | 2 MHz | 17 | Default for decoding |
+   | 4 MHz | 35 | Timing measurements (edges, exact baud rate) |
+   | 10 MHz | 87 | Unnecessary for decoding |
 3. Trigger on the negative (falling) edge of channel 1, the UART start bit.
 4. Add a UART decoder on channel 1 (as TX; RX stays empty): 115200 baud, 8 data bits, no
    parity, 1 stop bit (8N1), idle high.
