@@ -22,6 +22,7 @@ the flight controllers in this lab.
   the RP2350 GPIO errata can affect captures.
 - Breadboard, 400 points
 - Jumper wires, male/female, 15 cm, 10 pcs
+- Jumper wires, male/male, 10–25 cm, 65-pack, for breadboard links (added 2026-12-21)
 - Micro test clips with male dupont pin, 10 pcs
 - Resistors 330 Ω, 0.25 W, 10 pcs
 - JST-SH 1.0 mm cable with open end, 6-pin (check the pin count against the flight controller)
