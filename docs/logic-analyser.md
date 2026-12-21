@@ -195,6 +195,28 @@ In [MakeCode](https://makecode.microbit.org):
 
 Flash by copying the `.hex` file to the MICROBIT drive.
 
+The program as written in MakeCode's Python view:
+
+```python
+serial.redirect(SerialPin.P0, SerialPin.P1, 115200)
+
+def on_forever():
+    serial.write_line("Hello UAV")
+    pause(1000)
+forever(on_forever)
+
+def on_button_pressed_a():
+    serial.write_line("A")
+input.on_button_pressed(Button.A, on_button_pressed_a)
+
+def on_button_pressed_b():
+    serial.write_line("B")
+input.on_button_pressed(Button.B, on_button_pressed_b)
+```
+
+`"Hello UAV"` plus the line ending is 11 bytes. At 115200 baud with 8N1 framing (10 bits per
+byte) a line takes about 0.95 ms on the wire.
+
 ### Wiring
 
 | micro:bit | Logic analyser |
