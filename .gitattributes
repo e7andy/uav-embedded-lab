@@ -15,6 +15,7 @@
 # Logic analyser captures (sigrok / PulseView, Saleae)
 *.sr filter=lfs diff=lfs merge=lfs -text
 *.sal filter=lfs diff=lfs merge=lfs -text
+*.lac filter=lfs diff=lfs merge=lfs -text
 
 # Video and gyro data (DJI O4, Gyroflow)
 *.mp4 filter=lfs diff=lfs merge=lfs -text

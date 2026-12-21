@@ -214,8 +214,9 @@ def on_button_pressed_b():
 input.on_button_pressed(Button.B, on_button_pressed_b)
 ```
 
-`"Hello UAV"` plus the line ending is 11 bytes. At 115200 baud with 8N1 framing (10 bits per
-byte) a line takes about 0.95 ms on the wire.
+`"Hello UAV"` plus the line ending is 11 bytes, but the capture shows 32: MakeCode's
+`write_line` pads the text with spaces before CR LF (most likely to a 32-byte block). At
+115200 baud with 8N1 framing (10 bits per byte, 86.8 µs) a line takes about 2.8 ms on the wire.
 
 ### Wiring
 
@@ -230,16 +231,17 @@ The large edge rings P0 and GND take crocodile clips or the micro test clips.
 
 1. Give channel 1 a name in the capture settings, for example `TX`. The sigrok decoders in
    LogicAnalyzer 6.0.1 only list named channels; an unnamed channel cannot be picked as RX or TX.
-2. Sample rate at least 1 MHz (8–10 samples per bit at 115200 baud is plenty). At 2 MHz:
-   200 pre-samples and 3 000 post-samples cover one line with margin.
+2. Sample rate at least 1 MHz (8–10 samples per bit at 115200 baud is plenty). A padded line
+   takes about 2.8 ms, so at 1 MHz use 200 pre-samples and at least 4 000 post-samples. Raise
+   the post-samples in proportion with the sample rate, or the line is cut short.
 3. Trigger on the negative (falling) edge of channel 1, the UART start bit.
 4. Add a UART decoder on channel 1 (as TX; RX stays empty): 115200 baud, 8 data bits, no
    parity, 1 stop bit (8N1), idle high.
 5. Expected result: `Hello UAV` followed by CR LF once a second. The decoder may show bytes in
    hex by default: `48 65 6C 6C 6F` is `Hello`. Switch its output format to ASCII to see text.
 
-First run 2026-12-21: the capture decoded to `48 65 6C …` = `Hel…`, so the analyser, trigger and
-decoder work end to end.
+First run 2026-12-21: the full line decoded without framing errors; capture and notes in
+[test-data/2026-12-21-logic-analyser-microbit-uart](../test-data/2026-12-21-logic-analyser-microbit-uart/NOTES.md).
 
 ### Further exercises
 
