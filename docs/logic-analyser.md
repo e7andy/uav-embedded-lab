@@ -147,6 +147,24 @@ build a Y-cable later.
 Every capture also needs a ground connection. Ten test clips cover every capture in the table
 with ground, with spares.
 
+### Pin mapping
+
+GP0 and GP1 carry the trigger bridge, so the channels start at GP2. Verified 2026-12-20/21:
+3V3(OUT) through a resistor lead on GP2 (physical pin 4) shows as **channel 1**, rising from low
+to high on an edge trigger.
+
+| Channel | GPIO | Physical pin |
+| --- | --- | --- |
+| 1 | GP2 | 4 |
+
+The remaining channels are to be mapped the same way as they come into use.
+
+### Self-test
+
+A channel tied to GND never changes, so an edge trigger on it never fires and the capture just
+waits. To check a channel, start a capture with an edge trigger on it, then plug a resistor lead
+from 3V3(OUT) (pin 36) to the channel's GPIO row. Never VBUS or VSYS (pins 40 and 39, 5 V).
+
 ## First test: UART from a micro:bit
 
 Before measuring on the drones, the analyser is verified on a known signal. A BBC micro:bit is
