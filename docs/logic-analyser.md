@@ -161,7 +161,7 @@ to high on an edge trigger.
 | 4 | GP5 | 7 |
 | 5 | GP6 | 9 |
 
-Channels 1–4 tested 2026-12-21. The channels follow the GPIO numbers in order; the physical pins
+Channels 1–5 tested 2026-12-21. The channels follow the GPIO numbers in order; the physical pins
 skip the GND pins (3, 8, 13, 18, 23, 28, 33, 38). The remaining channels are to be confirmed as
 they come into use.
 
@@ -171,6 +171,11 @@ A channel tied to GND never changes, so an edge trigger on it never fires and th
 waits. The trigger must sit on the channel that gets the edge. To check a channel, start a
 capture with an edge trigger on it, then plug a resistor lead
 from 3V3(OUT) (pin 36) to the channel's GPIO row. Never VBUS or VSYS (pins 40 and 39, 5 V).
+
+A static level can be checked without an edge on that channel: hold the channel under test high
+with 3V3, put the trigger on another channel and give that one the edge. The capture then shows
+the triggered channel stepping up and the channel under test high throughout. Channel 5 was
+checked this way, with the trigger on channel 2.
 
 ## First test: UART from a micro:bit
 
