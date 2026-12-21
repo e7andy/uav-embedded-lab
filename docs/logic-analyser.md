@@ -228,10 +228,18 @@ The large edge rings P0 and GND take crocodile clips or the micro test clips.
 
 ### Capture and decode
 
-1. Sample rate at least 1 MHz (8–10 samples per bit at 115200 baud is plenty).
-2. Trigger on the falling edge of channel 1 (the UART start bit).
-3. Add a UART decoder: 115200 baud, 8 data bits, no parity, 1 stop bit (8N1), idle high.
-4. Expected result: `Hello` followed by CR LF once a second.
+1. Give channel 1 a name in the capture settings, for example `TX`. The sigrok decoders in
+   LogicAnalyzer 6.0.1 only list named channels; an unnamed channel cannot be picked as RX or TX.
+2. Sample rate at least 1 MHz (8–10 samples per bit at 115200 baud is plenty). At 2 MHz:
+   200 pre-samples and 3 000 post-samples cover one line with margin.
+3. Trigger on the negative (falling) edge of channel 1, the UART start bit.
+4. Add a UART decoder on channel 1 (as TX; RX stays empty): 115200 baud, 8 data bits, no
+   parity, 1 stop bit (8N1), idle high.
+5. Expected result: `Hello UAV` followed by CR LF once a second. The decoder may show bytes in
+   hex by default: `48 65 6C 6C 6F` is `Hello`. Switch its output format to ASCII to see text.
+
+First run 2026-12-21: the capture decoded to `48 65 6C …` = `Hel…`, so the analyser, trigger and
+decoder work end to end.
 
 ### Further exercises
 
